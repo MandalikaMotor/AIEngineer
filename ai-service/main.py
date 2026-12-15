@@ -1,12 +1,3 @@
-"""
-API Deteksi Transaksi Anomali — Bengkel Mandalika Motor
-Capstone Asah 2026 (A26-CS174) · AI Engineer
-
-Cara menjalankan di komputer sendiri:
-    pip install -r requirements.txt
-    uvicorn main:app --reload
-Lalu buka http://127.0.0.1:8000/docs  (halaman Swagger untuk mencoba API langsung).
-"""
 import math
 import os
 from contextlib import asynccontextmanager
@@ -29,12 +20,11 @@ import penjelas
 MODEL_PATH = os.environ.get(
     "MODEL_PATH", os.path.join(os.path.dirname(__file__), "model_anomali_mandalika.joblib")
 )
-API_KEY = os.environ.get("API_KEY")  # kalau diisi, backend wajib mengirim header X-API-Key
+API_KEY = os.environ.get("API_KEY")  
 
-# Batas "pemicu" untuk penjelasan singkat di respons (dasar: data normal tidak pernah melewati batas ini).
-BATAS_NOMINAL = 0.1     # |log10(diterima / tagihan)| — data normal selalu 0
-BATAS_JUMLAH = 10       # jumlah per item — data normal maksimal 4
-BATAS_HARGA = 0.8       # |log10(harga nota / harga katalog)| — data normal maksimal ~0,67
+BATAS_NOMINAL = 0.1     
+BATAS_JUMLAH = 10       
+BATAS_HARGA = 0.8       
 
 state = {"bundle": None, "error_muat": None}
 
@@ -44,7 +34,7 @@ async def lifespan(app: FastAPI):
     """Dijalankan sekali saat server menyala: memuat model ke memori."""
     try:
         state["bundle"] = joblib.load(MODEL_PATH)
-    except Exception as e:  # server tetap nyala supaya /health bisa melapor
+    except Exception as e:  
         state["error_muat"] = f"{type(e).__name__}: {e}"
     yield
 

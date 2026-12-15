@@ -1,13 +1,3 @@
-"""
-Penjelas anomali berbasis Gemini — Bengkel Mandalika Motor
-
-Tugas modul ini: mengubah hasil deteksi (angka + faktor_pemicu) menjadi penjelasan singkat
-dalam bahasa yang mudah dipahami owner bengkel.
-
-Prinsip utama: fungsi `buat_penjelasan()` TIDAK PERNAH melempar error. Kalau Gemini lambat,
-kuota habis, key salah, atau jawabannya tidak sesuai format, fungsi ini mengembalikan
-penjelasan sederhana dari `faktor_pemicu` yang sudah ada, lengkap dengan pesan yang jelas.
-"""
 import logging
 import os
 from dataclasses import dataclass
@@ -15,14 +5,14 @@ from typing import Optional
 
 import httpx
 
-try:  # membaca file .env saat dijalankan di laptop (di Render, pakai Environment Variables)
+try: 
     from dotenv import load_dotenv
 
     load_dotenv()
-except ImportError:  # python-dotenv tidak wajib
+except ImportError:  
     pass
 
-log = logging.getLogger("uvicorn.error")  # tampil di terminal uvicorn
+log = logging.getLogger("uvicorn.error")  
 
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
@@ -124,7 +114,7 @@ def susun_data_prompt(nota, hasil) -> str:
         f"Uang diterima: {rupiah(nota.received_amount)}",
         f"Tagihan seharusnya: {rupiah(nota.expected_amount)}",
     ]
-    for it in nota.items[:10]:  # batasi 10 item agar prompt tidak membengkak
+    for it in nota.items[:10]:  
         modal = "-" if it.is_jasa or it.harga_beli is None else rupiah(it.harga_beli)
         jenis = "jasa" if it.is_jasa else "unit"
         baris.append(
@@ -173,12 +163,12 @@ def panggil_gemini(data_prompt: str) -> str:
     except httpx.HTTPError:
         raise GeminiGagal("GAGAL_TERHUBUNG")
 
-    if r.status_code >= 400:  # catat penyebab sebenarnya di terminal server (isi pesan dari Google, tanpa key)
+    if r.status_code >= 400:  
         log.warning("Gemini HTTP %s (model %s): %s", r.status_code, _model(), str(getattr(r, "text", ""))[:300])
     if r.status_code == 429:
         raise GeminiGagal("KUOTA_HABIS")
     if r.status_code in (400, 401, 403):
-        raise GeminiGagal("KEY_DITOLAK")  # key salah/tidak aktif, atau nama model salah
+        raise GeminiGagal("KEY_DITOLAK")  
     if r.status_code >= 400:
         raise GeminiGagal("ERROR_GEMINI")
 
@@ -186,14 +176,14 @@ def panggil_gemini(data_prompt: str) -> str:
         kandidat = r.json()["candidates"][0]
         teks = "".join(p.get("text", "") for p in kandidat["content"]["parts"]).strip()
     except (KeyError, IndexError, TypeError, ValueError):
-        raise GeminiGagal("RESPONS_KOSONG")  # mis. diblokir filter keamanan
+        raise GeminiGagal("RESPONS_KOSONG")  
     if not teks:
         raise GeminiGagal("RESPONS_KOSONG")
     if kandidat.get("finishReason") == "MAX_TOKENS":
         raise GeminiGagal("JAWABAN_TERPOTONG")
     if "Ringkasan:" not in teks:
         raise GeminiGagal("FORMAT_TIDAK_SESUAI")
-    return teks[teks.index("Ringkasan:"):]  # buang kalimat pembuka jika ada
+    return teks[teks.index("Ringkasan:"):]  
 
 
 # --------------------------------------------------------------------------------------
@@ -215,14 +205,13 @@ def penjelasan_sederhana(faktor_pemicu: list) -> str:
 @dataclass
 class HasilPenjelasan:
     teks: str
-    sumber: str  # "gemini" | "sederhana" | "tidak_perlu"
+    sumber: str  
     kode_fallback: Optional[str] = None
     pesan_fallback: Optional[str] = None
 
 
 def buat_penjelasan(nota, hasil) -> HasilPenjelasan:
     """Selalu mengembalikan penjelasan; tidak pernah melempar error."""
-    # Nota normal: tidak perlu memanggil Gemini (hemat kuota dan lebih cepat).
     if not hasil.is_anomaly and not hasil.flag_rugi:
         return HasilPenjelasan("Nota ini tampak wajar, tidak ada yang perlu diperiksa.", "tidak_perlu")
 
@@ -231,7 +220,7 @@ def buat_penjelasan(nota, hasil) -> HasilPenjelasan:
         return HasilPenjelasan(teks, "gemini")
     except GeminiGagal as e:
         kode = e.kode
-    except Exception:  # apa pun yang tak terduga: API tetap harus membalas
+    except Exception:  
         kode = "KESALAHAN_TAK_TERDUGA"
 
     return HasilPenjelasan(

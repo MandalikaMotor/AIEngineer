@@ -1,4 +1,3 @@
-"""Tes untuk /explain-anomaly. Gemini ditiru (mock), jadi tidak butuh internet atau API key."""
 import httpx
 import pytest
 from fastapi.testclient import TestClient
@@ -32,7 +31,7 @@ JAWABAN_BAGUS = ("Ringkasan: Uang diterima jauh lebih kecil dari tagihan.\n"
 
 @pytest.fixture(scope="module")
 def client():
-    with TestClient(app) as c:  # "with" supaya model dimuat (lifespan)
+    with TestClient(app) as c:  
         yield c
 
 
@@ -67,9 +66,9 @@ def test_sukses_pakai_gemini(client, monkeypatch):
     d = r.json()
     assert d["is_anomaly"] is True
     assert d["sumber_penjelasan"] == "gemini"
-    assert d["penjelasan"].startswith("Ringkasan:")   # kalimat pembuka dibuang
+    assert d["penjelasan"].startswith("Ringkasan:")   
     assert d["pesan_fallback"] is None
-    assert d["faktor_pemicu"]                          # field lama tetap ada
+    assert d["faktor_pemicu"]                          
 
 
 def test_nota_normal_tidak_memanggil_gemini(client, monkeypatch):
@@ -92,7 +91,7 @@ def test_fallback_timeout(client, monkeypatch):
     assert d["sumber_penjelasan"] == "sederhana"
     assert d["kode_fallback"] == "TIMEOUT"
     assert "terlalu lama" in d["pesan_fallback"]
-    assert "Rp320.000" in d["penjelasan"]              # berasal dari faktor_pemicu
+    assert "Rp320.000" in d["penjelasan"]              
 
 
 def test_fallback_kuota_habis(client, monkeypatch):
@@ -156,7 +155,7 @@ def test_prompt_berisi_fakta_dan_key_tidak_bocor(client, monkeypatch):
     client.post("/explain-anomaly", json=NOTA_ANOMALI)
     isi = tertangkap["json"]["contents"][0]["parts"][0]["text"]
     assert "SP-081" in isi and "Rp3.200.000" in isi and "Rp320.000" in isi
-    assert "kunci-palsu" not in tertangkap["url"]       # key lewat header, bukan di URL
+    assert "kunci-palsu" not in tertangkap["url"]       
     assert tertangkap["headers"]["x-goog-api-key"] == "kunci-palsu-untuk-tes"
     assert tertangkap["timeout"] > 0
 

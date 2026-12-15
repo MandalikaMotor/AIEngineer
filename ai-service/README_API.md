@@ -1,4 +1,4 @@
-# API Deteksi Anomali — Cara Pakai
+# API Deteksi Anomali
 
 ## Isi folder
 | File | Fungsi |
