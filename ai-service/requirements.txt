@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic>=2
+numpy
+pandas
+joblib
+scikit-learn==1.6.1
+httpx
+python-dotenv
+# khusus untuk menjalankan tes (opsional):
+pytest
