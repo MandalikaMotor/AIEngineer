@@ -1,0 +1,244 @@
+[
+ {
+  "antecedents": [
+   "JS-001"
+  ],
+  "consequents": [
+   "SP-191"
+  ],
+  "support": 0.085866,
+  "confidence": 0.837037,
+  "lift": 9.414878
+ },
+ {
+  "antecedents": [
+   "SP-191"
+  ],
+  "consequents": [
+   "JS-001"
+  ],
+  "support": 0.085866,
+  "confidence": 0.965812,
+  "lift": 9.414878
+ },
+ {
+  "antecedents": [
+   "JS-002"
+  ],
+  "consequents": [
+   "SP-050"
+  ],
+  "support": 0.06535,
+  "confidence": 0.434343,
+  "lift": 6.646465
+ },
+ {
+  "antecedents": [
+   "SP-050"
+  ],
+  "consequents": [
+   "JS-002"
+  ],
+  "support": 0.06535,
+  "confidence": 1.0,
+  "lift": 6.646465
+ },
+ {
+  "antecedents": [
+   "SP-066"
+  ],
+  "consequents": [
+   "JS-002"
+  ],
+  "support": 0.031155,
+  "confidence": 0.854167,
+  "lift": 5.677189
+ },
+ {
+  "antecedents": [
+   "JS-002"
+  ],
+  "consequents": [
+   "SP-066"
+  ],
+  "support": 0.031155,
+  "confidence": 0.207071,
+  "lift": 5.677189
+ },
+ {
+  "antecedents": [
+   "SP-126"
+  ],
+  "consequents": [
+   "JS-002"
+  ],
+  "support": 0.012158,
+  "confidence": 1.0,
+  "lift": 6.646465
+ },
+ {
+  "antecedents": [
+   "SP-018"
+  ],
+  "consequents": [
+   "JS-003"
+  ],
+  "support": 0.073708,
+  "confidence": 0.82906,
+  "lift": 6.949317
+ },
+ {
+  "antecedents": [
+   "JS-003"
+  ],
+  "consequents": [
+   "SP-018"
+  ],
+  "support": 0.073708,
+  "confidence": 0.617834,
+  "lift": 6.949317
+ },
+ {
+  "antecedents": [
+   "SP-195"
+  ],
+  "consequents": [
+   "JS-003"
+  ],
+  "support": 0.010638,
+  "confidence": 0.636364,
+  "lift": 5.334105
+ },
+ {
+  "antecedents": [
+   "SP-081"
+  ],
+  "consequents": [
+   "JS-004"
+  ],
+  "support": 0.075988,
+  "confidence": 0.657895,
+  "lift": 3.637771
+ },
+ {
+  "antecedents": [
+   "JS-004"
+  ],
+  "consequents": [
+   "SP-081"
+  ],
+  "support": 0.075988,
+  "confidence": 0.420168,
+  "lift": 3.637771
+ },
+ {
+  "antecedents": [
+   "SP-291"
+  ],
+  "consequents": [
+   "JS-004"
+  ],
+  "support": 0.076748,
+  "confidence": 0.776923,
+  "lift": 4.295928
+ },
+ {
+  "antecedents": [
+   "JS-004"
+  ],
+  "consequents": [
+   "SP-291"
+  ],
+  "support": 0.076748,
+  "confidence": 0.42437,
+  "lift": 4.295928
+ },
+ {
+  "antecedents": [
+   "JS-005"
+  ],
+  "consequents": [
+   "SP-226"
+  ],
+  "support": 0.012158,
+  "confidence": 0.222222,
+  "lift": 18.277778
+ },
+ {
+  "antecedents": [
+   "SP-226"
+  ],
+  "consequents": [
+   "JS-005"
+  ],
+  "support": 0.012158,
+  "confidence": 1.0,
+  "lift": 18.277778
+ },
+ {
+  "antecedents": [
+   "SP-235"
+  ],
+  "consequents": [
+   "JS-005"
+  ],
+  "support": 0.010638,
+  "confidence": 1.0,
+  "lift": 18.277778
+ },
+ {
+  "antecedents": [
+   "JS-005"
+  ],
+  "consequents": [
+   "SP-235"
+  ],
+  "support": 0.010638,
+  "confidence": 0.194444,
+  "lift": 18.277778
+ },
+ {
+  "antecedents": [
+   "SP-046"
+  ],
+  "consequents": [
+   "JS-009"
+  ],
+  "support": 0.044073,
+  "confidence": 0.517857,
+  "lift": 8.737179
+ },
+ {
+  "antecedents": [
+   "JS-009"
+  ],
+  "consequents": [
+   "SP-046"
+  ],
+  "support": 0.044073,
+  "confidence": 0.74359,
+  "lift": 8.737179
+ },
+ {
+  "antecedents": [
+   "SP-046"
+  ],
+  "consequents": [
+   "SP-082"
+  ],
+  "support": 0.015957,
+  "confidence": 0.1875,
+  "lift": 7.05
+ },
+ {
+  "antecedents": [
+   "SP-082"
+  ],
+  "consequents": [
+   "SP-046"
+  ],
+  "support": 0.015957,
+  "confidence": 0.6,
+  "lift": 7.05
+ }
+]

@@ -1,0 +1,1562 @@
+{
+ "SP-001": {
+  "nama": "Aki",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-002": {
+  "nama": "Aki Bellford",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-003": {
+  "nama": "Aki GTZ",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-004": {
+  "nama": "Aki Incoe",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-005": {
+  "nama": "Arang Starter AHM",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-006": {
+  "nama": "As Pulley CVT",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-007": {
+  "nama": "AS Roda Belakang",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-008": {
+  "nama": "As Roda Depan",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-009": {
+  "nama": "As Shock AHM",
+  "kategori": "Shockbreaker & Kaki",
+  "is_jasa": false
+ },
+ "SP-010": {
+  "nama": "As Shock Depan AHM",
+  "kategori": "Shockbreaker & Kaki",
+  "is_jasa": false
+ },
+ "SP-011": {
+  "nama": "As Shock KZL",
+  "kategori": "Shockbreaker & Kaki",
+  "is_jasa": false
+ },
+ "SP-012": {
+  "nama": "Ban Dalam",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-013": {
+  "nama": "Ban Dalam 70x17 IRC",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-014": {
+  "nama": "Ban Dalam 80x12",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-015": {
+  "nama": "Ban Luar 100x14",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-016": {
+  "nama": "Ban Luar 140 x 14 IRC",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-017": {
+  "nama": "Ban Luar 275x12",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-018": {
+  "nama": "Ban Luar 70x17",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-019": {
+  "nama": "Ban Luar 80x14 IRC",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-020": {
+  "nama": "Ban Luar 80x17",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-021": {
+  "nama": "Ban Luar 90x14",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-022": {
+  "nama": "Ban Luar 90x17",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-023": {
+  "nama": "Ban Luar Corsa",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-024": {
+  "nama": "Ban Luar FDR",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-025": {
+  "nama": "Ban Luar Swallow",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-026": {
+  "nama": "Batok Depan",
+  "kategori": "Knalpot & Body",
+  "is_jasa": false
+ },
+ "SP-027": {
+  "nama": "Baut",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-028": {
+  "nama": "Baut Busi",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-029": {
+  "nama": "Baut CVT",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-030": {
+  "nama": "Baut Klep NPP",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-031": {
+  "nama": "Baut Knalpot",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-032": {
+  "nama": "Baut M4",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-033": {
+  "nama": "Baut Master",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-034": {
+  "nama": "Baut Roda",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-035": {
+  "nama": "Baut Tutup Shock",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-036": {
+  "nama": "Bearing Ball",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-037": {
+  "nama": "Bearing CVT Aerox",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-038": {
+  "nama": "Bearing CVT Beat",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-039": {
+  "nama": "Bearing CVT Mio",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-040": {
+  "nama": "Bearing CVT NMAX",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-041": {
+  "nama": "Bearing CVT Scoopy",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-042": {
+  "nama": "Bearing CVT Vario",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-043": {
+  "nama": "Bearing NSK",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-044": {
+  "nama": "Bearing Pulley",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-045": {
+  "nama": "Bendix Starter",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-046": {
+  "nama": "Blok Seker",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-047": {
+  "nama": "Bohlam Lampu Depan NMAX",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-048": {
+  "nama": "Bohlam Lampu Depan Scoopy",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-049": {
+  "nama": "Bohlam Lampu Depan Vario",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-050": {
+  "nama": "Bohlam Lampu Rem Beat",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-051": {
+  "nama": "Bohlam Lampu Rem Mio",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-052": {
+  "nama": "Bohlam Lampu Rem Vario",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-053": {
+  "nama": "Bohlam Lampu Sein",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-054": {
+  "nama": "Bohlam Lampu Sein Beat",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-055": {
+  "nama": "Bohlam Lampu Sein Mio",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-056": {
+  "nama": "Bohlam Lampu Sein NMAX",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-057": {
+  "nama": "Bohlam Lampu Sein PCX",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-058": {
+  "nama": "Bohlam Lampu Sein Vario",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-059": {
+  "nama": "Bohlam Lampu Stop",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-060": {
+  "nama": "Boost Valve",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-061": {
+  "nama": "Bosh Shock",
+  "kategori": "Shockbreaker & Kaki",
+  "is_jasa": false
+ },
+ "SP-062": {
+  "nama": "Box Filter",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-063": {
+  "nama": "Brush Set",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-064": {
+  "nama": "Budukan Spion",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-065": {
+  "nama": "Bushing Swing Arm",
+  "kategori": "Shockbreaker & Kaki",
+  "is_jasa": false
+ },
+ "SP-066": {
+  "nama": "Busi",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-067": {
+  "nama": "Busi Bosch",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-068": {
+  "nama": "Busi Champion",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-069": {
+  "nama": "Busi Denso",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-070": {
+  "nama": "Busi Federal",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-071": {
+  "nama": "Busi GL NGK",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-072": {
+  "nama": "Busi Panjang NGK",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-073": {
+  "nama": "Busi Pendek",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-074": {
+  "nama": "Busi Pendek HHM",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-075": {
+  "nama": "Busi Racing TDR",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-076": {
+  "nama": "Camshaft",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-077": {
+  "nama": "Cangklong",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-078": {
+  "nama": "CDI Beat",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-079": {
+  "nama": "CDI Jupiter Z",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-080": {
+  "nama": "CDI Mio",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-081": {
+  "nama": "CDI NMAX",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-082": {
+  "nama": "CDI Rextor",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-083": {
+  "nama": "CDI Satria FU",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-084": {
+  "nama": "CDI Vario",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-085": {
+  "nama": "Cover Body Set",
+  "kategori": "Knalpot & Body",
+  "is_jasa": false
+ },
+ "SP-086": {
+  "nama": "Dinamo",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-087": {
+  "nama": "Dinamo Beat",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-088": {
+  "nama": "Dinamo Mio",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-089": {
+  "nama": "Disc Pad",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-090": {
+  "nama": "Filter Bensin",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-091": {
+  "nama": "Filter Oli Aspira",
+  "kategori": "Oli & Cairan",
+  "is_jasa": false
+ },
+ "SP-092": {
+  "nama": "Filter Udara",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-093": {
+  "nama": "Filter Udara Sakura",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-094": {
+  "nama": "Filter Udara TDR",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-095": {
+  "nama": "Filter Udara Vario",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-096": {
+  "nama": "Fitting Lampu Sein",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-097": {
+  "nama": "Fitting YMH",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-098": {
+  "nama": "Flasher Sein",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-099": {
+  "nama": "Footstep Belakang",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-100": {
+  "nama": "Fuel Pump Assy",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-101": {
+  "nama": "Gasket Blok Mesin",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-102": {
+  "nama": "Gasket Knalpot",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-103": {
+  "nama": "Gear Set Depan Belakang",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-104": {
+  "nama": "Hand Grip",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-105": {
+  "nama": "Handel Kanan",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-106": {
+  "nama": "Handel Kiri",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-107": {
+  "nama": "Handle Kopling",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-108": {
+  "nama": "Holder Gas",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-109": {
+  "nama": "Injector Mio J",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-110": {
+  "nama": "Intake Manifold",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-111": {
+  "nama": "Jari-Jari Roda",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-112": {
+  "nama": "Kabel Body Set",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-113": {
+  "nama": "Kabel Busi",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-114": {
+  "nama": "Kabel Kopling Byson",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-115": {
+  "nama": "Kaliper Belakang",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-116": {
+  "nama": "Kampas Ganda",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-117": {
+  "nama": "Kampas Ganda Aerox",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-118": {
+  "nama": "Kampas Ganda NMAX",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-119": {
+  "nama": "Kampas Ganda PCX",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-120": {
+  "nama": "Kampas Ganda Scoopy",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-121": {
+  "nama": "Kampas Ganda TDR",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-122": {
+  "nama": "Kampas Ganda Vario",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-123": {
+  "nama": "Kampas Kopling FCC",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-124": {
+  "nama": "Kampas Kopling Manual",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-125": {
+  "nama": "Kampas Kopling SGP",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-126": {
+  "nama": "Kampas Rem",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-127": {
+  "nama": "Kampas Rem ASP",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-128": {
+  "nama": "Kampas Rem Belakang",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-129": {
+  "nama": "Kampas Rem Belakang Aspira",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-130": {
+  "nama": "Kampas Rem Belakang Mio",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-131": {
+  "nama": "Kampas Rem Belakang Nissin",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-132": {
+  "nama": "Kampas Rem Belakang Vario",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-133": {
+  "nama": "Kampas Rem Cakram Depan",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-134": {
+  "nama": "Kampas Rem Depan",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-135": {
+  "nama": "Kampas Rem Depan Nissin",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-136": {
+  "nama": "Kampas Rem Depan NMAX",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-137": {
+  "nama": "Kampas Rem Depan PCX",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-138": {
+  "nama": "Kampas Rem TDR",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-139": {
+  "nama": "Karburator Jupiter Z",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-140": {
+  "nama": "Karburator Mio",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-141": {
+  "nama": "Karburator Revo",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-142": {
+  "nama": "Karburator Vega",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-143": {
+  "nama": "Karet Ban",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-144": {
+  "nama": "Karet Boot",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-145": {
+  "nama": "Karet Foot Step",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-146": {
+  "nama": "Karet Footstep Belakang",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-147": {
+  "nama": "Karet Gear",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-148": {
+  "nama": "Karet Head",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-149": {
+  "nama": "Karet Kick Starter",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-150": {
+  "nama": "Karet Mounting",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-151": {
+  "nama": "Karet Tutup Shock",
+  "kategori": "Shockbreaker & Kaki",
+  "is_jasa": false
+ },
+ "SP-152": {
+  "nama": "Karet Vanbelt Bando",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-153": {
+  "nama": "Keteng",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-154": {
+  "nama": "Kipas Radiator",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-155": {
+  "nama": "Kiprok KRS",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-156": {
+  "nama": "Kiprok KVB AHM",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-157": {
+  "nama": "Kiprok KVB TKYM",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-158": {
+  "nama": "Kiprok Mio",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-159": {
+  "nama": "Kiprok NMAX",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-160": {
+  "nama": "Kiprok Rextor",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-161": {
+  "nama": "Kiprok Shindengen",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-162": {
+  "nama": "Kit Rem Belakang",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-163": {
+  "nama": "Klakson",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-164": {
+  "nama": "Klakson Waterproof",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-165": {
+  "nama": "Klem Selang Radiator",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-166": {
+  "nama": "Klep FDR",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-167": {
+  "nama": "Klep In",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-168": {
+  "nama": "Klep Out",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-169": {
+  "nama": "Klip",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-170": {
+  "nama": "Klip Kampas Ganda",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-171": {
+  "nama": "Koil Racing XP",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-172": {
+  "nama": "Komstir",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-173": {
+  "nama": "Kunci Pentil",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-174": {
+  "nama": "Laher Arm",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-175": {
+  "nama": "Laher CVT",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-176": {
+  "nama": "Laher CVT Aerox",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-177": {
+  "nama": "Laher CVT Beat/Scoopy",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-178": {
+  "nama": "Laher CVT Mio/Fino",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-179": {
+  "nama": "Laher CVT PCX",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-180": {
+  "nama": "Laher CVT Vario 125",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-181": {
+  "nama": "Laher Pulley",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-182": {
+  "nama": "Laher Roda Depan",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-183": {
+  "nama": "Lampu Sein LED",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-184": {
+  "nama": "Leher Knalpot",
+  "kategori": "Knalpot & Body",
+  "is_jasa": false
+ },
+ "SP-185": {
+  "nama": "Lem Gasket",
+  "kategori": "Oli & Cairan",
+  "is_jasa": false
+ },
+ "SP-186": {
+  "nama": "Mur Pulley",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-187": {
+  "nama": "Mur Roda",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-188": {
+  "nama": "Noken As",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-189": {
+  "nama": "Oil Seal Sokar",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-190": {
+  "nama": "Oli Gardan Matic",
+  "kategori": "Oli & Cairan",
+  "is_jasa": false
+ },
+ "SP-191": {
+  "nama": "Oli Mesin AHM Oil",
+  "kategori": "Oli & Cairan",
+  "is_jasa": false
+ },
+ "SP-192": {
+  "nama": "Oli Mesin Federal",
+  "kategori": "Oli & Cairan",
+  "is_jasa": false
+ },
+ "SP-193": {
+  "nama": "Oli Mesin Motul",
+  "kategori": "Oli & Cairan",
+  "is_jasa": false
+ },
+ "SP-194": {
+  "nama": "Oli Mesin MPX2",
+  "kategori": "Oli & Cairan",
+  "is_jasa": false
+ },
+ "SP-195": {
+  "nama": "Oli Mesin Top 1",
+  "kategori": "Oli & Cairan",
+  "is_jasa": false
+ },
+ "SP-196": {
+  "nama": "Oli Mesin Yamalube",
+  "kategori": "Oli & Cairan",
+  "is_jasa": false
+ },
+ "SP-197": {
+  "nama": "One Way Starter Mio",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-198": {
+  "nama": "Oring",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-199": {
+  "nama": "Oring Cover",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-200": {
+  "nama": "Oring Head Beat",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-201": {
+  "nama": "Oring Klep",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-202": {
+  "nama": "Oring Pulley Beat",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-203": {
+  "nama": "Paking Bulat SOC",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-204": {
+  "nama": "Paking CVT",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-205": {
+  "nama": "Paking Gardan",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-206": {
+  "nama": "Paking Head KZR",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-207": {
+  "nama": "Paking Kertas",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-208": {
+  "nama": "Paking Knalpot",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-209": {
+  "nama": "Paking Kopling",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-210": {
+  "nama": "Panel Depan Vario",
+  "kategori": "Knalpot & Body",
+  "is_jasa": false
+ },
+ "SP-211": {
+  "nama": "Panel Meter Digital",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-212": {
+  "nama": "Payung Klep",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-213": {
+  "nama": "Pelampung Tangki",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-214": {
+  "nama": "Pentil Ban",
+  "kategori": "Ban & Roda",
+  "is_jasa": false
+ },
+ "SP-215": {
+  "nama": "Per CVT",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-216": {
+  "nama": "Per Honda",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-217": {
+  "nama": "Per Kopling",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-218": {
+  "nama": "Per Lampu Sein",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-219": {
+  "nama": "Per Pedal Rem",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-220": {
+  "nama": "Per Roda",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-221": {
+  "nama": "Per Shock",
+  "kategori": "Shockbreaker & Kaki",
+  "is_jasa": false
+ },
+ "SP-222": {
+  "nama": "Per Shock KZL",
+  "kategori": "Shockbreaker & Kaki",
+  "is_jasa": false
+ },
+ "SP-223": {
+  "nama": "Piringan Karisma",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-224": {
+  "nama": "Pompa Bensin",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-225": {
+  "nama": "Rantai Keteng Supra",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-226": {
+  "nama": "Rantai Roda 428H",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-227": {
+  "nama": "Rantai Roda KMC",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-228": {
+  "nama": "Relay Aspira",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-229": {
+  "nama": "Relay Kunci",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-230": {
+  "nama": "Ring",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-231": {
+  "nama": "Ring Komstir",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-232": {
+  "nama": "Ring Rumah Roller",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-233": {
+  "nama": "Roller Genio",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-234": {
+  "nama": "Roller Kitaco",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-235": {
+  "nama": "Roller Mio",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-236": {
+  "nama": "Roller NMAX",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-237": {
+  "nama": "Roller Scoopy",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-238": {
+  "nama": "Rumah Plat",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-239": {
+  "nama": "Rumah Sekring",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-240": {
+  "nama": "Saklar Kanan Supra",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-241": {
+  "nama": "Sambungan Spion",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-242": {
+  "nama": "Seal Kruk As Aerox",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-243": {
+  "nama": "Seal Magnet",
+  "kategori": "Bearing & Seal",
+  "is_jasa": false
+ },
+ "SP-244": {
+  "nama": "Seal Master",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-245": {
+  "nama": "Seal Master Belakang",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-246": {
+  "nama": "Seal Pulley",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-247": {
+  "nama": "Selang Aki",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-248": {
+  "nama": "Selang Bensin",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-249": {
+  "nama": "Selang Radiator",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-250": {
+  "nama": "Selang Rem",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-251": {
+  "nama": "Selongsong Gas",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-252": {
+  "nama": "Sensor Speed",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-253": {
+  "nama": "Setelan Rantai",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-254": {
+  "nama": "Shock As Mio",
+  "kategori": "Shockbreaker & Kaki",
+  "is_jasa": false
+ },
+ "SP-255": {
+  "nama": "Shock Belakang",
+  "kategori": "Shockbreaker & Kaki",
+  "is_jasa": false
+ },
+ "SP-256": {
+  "nama": "Shock Belakang YMH",
+  "kategori": "Shockbreaker & Kaki",
+  "is_jasa": false
+ },
+ "SP-257": {
+  "nama": "Silincer Knalpot",
+  "kategori": "Knalpot & Body",
+  "is_jasa": false
+ },
+ "SP-258": {
+  "nama": "Slider",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-259": {
+  "nama": "Slider CVT",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-260": {
+  "nama": "Soket Kanan",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-261": {
+  "nama": "Spidometer Assy",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-262": {
+  "nama": "Spion",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-263": {
+  "nama": "Spull Mio",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-264": {
+  "nama": "Spull Vario",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-265": {
+  "nama": "Standar Samping",
+  "kategori": "Shockbreaker & Kaki",
+  "is_jasa": false
+ },
+ "SP-266": {
+  "nama": "Standar Tengah",
+  "kategori": "Shockbreaker & Kaki",
+  "is_jasa": false
+ },
+ "SP-267": {
+  "nama": "Stang Seher",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-268": {
+  "nama": "Stang Setir Motor",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-269": {
+  "nama": "Switch Rem",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-270": {
+  "nama": "Switch Rem Kiri PCX",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-271": {
+  "nama": "Switch Starter",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-272": {
+  "nama": "Tali Gas Federal",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-273": {
+  "nama": "Tali Gas Mio FDR",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-274": {
+  "nama": "Tali Kopling",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-275": {
+  "nama": "Tali Rem",
+  "kategori": "Sistem Rem",
+  "is_jasa": false
+ },
+ "SP-276": {
+  "nama": "Tameng Knalpot",
+  "kategori": "Knalpot & Body",
+  "is_jasa": false
+ },
+ "SP-277": {
+  "nama": "Tensioner Keteng",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-278": {
+  "nama": "Tombol Sein",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-279": {
+  "nama": "Tombol Sein KYM",
+  "kategori": "Kelistrikan",
+  "is_jasa": false
+ },
+ "SP-280": {
+  "nama": "Tonjokan Keteng",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-281": {
+  "nama": "Top Set Asta",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-282": {
+  "nama": "Top Set Gasket",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-283": {
+  "nama": "Top Set K44",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-284": {
+  "nama": "Top Set V125",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-285": {
+  "nama": "Tutup As",
+  "kategori": "Aksesoris & Baut",
+  "is_jasa": false
+ },
+ "SP-286": {
+  "nama": "Tutup As Shock",
+  "kategori": "Shockbreaker & Kaki",
+  "is_jasa": false
+ },
+ "SP-287": {
+  "nama": "Tutup Filter",
+  "kategori": "Filter & Bahan Bakar",
+  "is_jasa": false
+ },
+ "SP-288": {
+  "nama": "Tutup Oli",
+  "kategori": "Oli & Cairan",
+  "is_jasa": false
+ },
+ "SP-289": {
+  "nama": "Tutup Rantai Keteng",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "SP-290": {
+  "nama": "Tutup Roller Vario",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-291": {
+  "nama": "Vanbelt Beat FI",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-292": {
+  "nama": "Vanbelt Mio J",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-293": {
+  "nama": "Vanbelt Racing",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-294": {
+  "nama": "V-Belt",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-295": {
+  "nama": "V-Belt Extreme",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-296": {
+  "nama": "V-Belt Freego",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-297": {
+  "nama": "V-Belt KT",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-298": {
+  "nama": "V-Belt Mio/Fino",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-299": {
+  "nama": "V-Belt Mitsuboshi",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-300": {
+  "nama": "V-Belt Only",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-301": {
+  "nama": "V-Belt PCX",
+  "kategori": "CVT & Transmisi",
+  "is_jasa": false
+ },
+ "SP-302": {
+  "nama": "Water Pump Vixion",
+  "kategori": "Mesin & Gasket",
+  "is_jasa": false
+ },
+ "JS-001": {
+  "nama": "Jasa Ganti Oli / Tambal Ban",
+  "kategori": "Jasa Servis",
+  "is_jasa": true
+ },
+ "JS-002": {
+  "nama": "Jasa Pasang Kampas Rem / Busi / Lampu",
+  "kategori": "Jasa Servis",
+  "is_jasa": true
+ },
+ "JS-003": {
+  "nama": "Jasa Ganti Ban Luar / Dalam",
+  "kategori": "Jasa Servis",
+  "is_jasa": true
+ },
+ "JS-004": {
+  "nama": "Jasa Servis Ringan / Tune Up",
+  "kategori": "Jasa Servis",
+  "is_jasa": true
+ },
+ "JS-005": {
+  "nama": "Jasa Servis CVT Lengkap",
+  "kategori": "Jasa Servis",
+  "is_jasa": true
+ },
+ "JS-006": {
+  "nama": "Jasa Servis Karburator / Injeksi",
+  "kategori": "Jasa Servis",
+  "is_jasa": true
+ },
+ "JS-007": {
+  "nama": "Jasa Ganti Rantai / Gear Set / Komstir",
+  "kategori": "Jasa Servis",
+  "is_jasa": true
+ },
+ "JS-008": {
+  "nama": "Jasa Bongkar Pasang Shockbreaker",
+  "kategori": "Jasa Servis",
+  "is_jasa": true
+ },
+ "JS-009": {
+  "nama": "Jasa Turun Mesin / Overhaul",
+  "kategori": "Jasa Servis",
+  "is_jasa": true
+ },
+ "JS-010": {
+  "nama": "Jasa Perbaikan Kelistrikan / Kabel Body",
+  "kategori": "Jasa Servis",
+  "is_jasa": true
+ }
+}
