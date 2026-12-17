@@ -1,0 +1,13 @@
+{
+ "algorithm": "apriori",
+ "min_support": 0.01,
+ "min_confidence": 0.1,
+ "score": "confidence*lift",
+ "train_period": "2025-01-01..2025-10-31",
+ "n_baskets_train": 1316,
+ "n_rules": 22,
+ "metrics_test": {
+  "HitRate@3": 0.8924,
+  "Coverage": 0.9283
+ }
+}
