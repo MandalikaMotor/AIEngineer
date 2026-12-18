@@ -151,9 +151,9 @@ GEMINI_MODEL=gemini-3.5-flash-lite
 | `GEMINI_MODEL` | Tidak | Model Gemini yang dipakai. Jika tidak diisi, kode memakai `gemini-3.5-flash-lite` |
 | `GEMINI_TIMEOUT` | Tidak | Batas tunggu Gemini dalam detik (default `8`) |
 | `MODEL_PATH` | Tidak | Lokasi file model jika bukan default (`model_anomali_mandalika.joblib` di folder yang sama dengan `main.py`) |
-| `PYTHON_VERSION` | Hanya di Render | Isi `3.12.8` |
+| `RAILPACK_PYTHON_VERSION` | Hanya di Railway (opsional) | Isi `3.12` agar sama dengan versi pengembangan. Jika tidak diisi, Railway memakai versi Python bawaannya |
 
-Di laptop, variabel ini ditulis di `.env`. Di Render, ditulis di menu **Environment**. **Jangan pernah** menuliskan nilai key di README, kode, atau GitHub.
+Di laptop, variabel ini ditulis di `.env`. Di Railway, ditulis di tab **Variables** pada service. **Jangan pernah** menuliskan nilai key di README, kode, atau GitHub.
 
 ---
 
@@ -189,20 +189,27 @@ python -m pytest -q
 Tes memakai Gemini tiruan sehingga **tidak butuh internet maupun key**. Hasil saat README ini ditulis: **20 tes lulus** (lihat [bagian 9.6](#96-pengujian-layanan)).
 
 
-### Deploy ke Render (paket gratis)
+### Deploy ke Railway
 1. Unggah folder ini ke GitHub (repo **private**). Pastikan `.env` dan `venv/` **tidak ikut**.
-2. Render → **New → Web Service** → pilih repo. Jika API berada di subfolder repo, isi **Root Directory** dengan nama subfolder itu.
-3. **Runtime:** Python. **Build Command:** `pip install -r requirements.txt`. **Start Command:** `uvicorn main:app --host 0.0.0.0 --port $PORT`. **Instance Type:** Free.
-4. Di **Environment** tambahkan `PYTHON_VERSION`, `API_KEY`, dan `GEMINI_API_KEY`.
-5. Setelah status **Live**, buka `<url>/health` dan pastikan `model_dimuat` dan `penjelas_ai_siap` bernilai `true`.
+2. Buka [railway.com](https://railway.com) → **New Project** → **Deploy from GitHub repo** → pilih repo ini (beri akses GitHub ke repo private jika diminta). Railway mengenali proyek Python dan memasang `requirements.txt` secara otomatis.
+3. Jika API berada di subfolder repo, buka service → tab **Settings** → isi **Root Directory** dengan nama subfolder itu.
+4. Pada **Settings**, isi **Start Command** dengan:
+   ```
+   uvicorn main:app --host 0.0.0.0 --port $PORT
+   ```
+   Railway mengisi `PORT` otomatis, jadi nilainya tidak perlu ditulis sendiri.
+5. Buka tab **Variables**, lalu tambahkan `API_KEY`, `GEMINI_API_KEY`, dan `RAILPACK_PYTHON_VERSION` (isi `3.12`). `GEMINI_MODEL` boleh ditambahkan jika ingin mengganti model.
+6. Pada **Settings → Networking**, klik **Generate Domain**. Service tidak bisa diakses publik sebelum domain dibuat.
+7. *(Disarankan)* Pada **Settings**, atur **Healthcheck Path** ke `/health` agar Railway memastikan layanan sehat sebelum menerima trafik.
+8. Setelah deploy selesai, buka `<url>/health` dan pastikan `model_dimuat` dan `penjelas_ai_siap` bernilai `true`.
 
-> Paket gratis Render "tidur" setelah sekitar 15 menit tidak dipakai. Panggilan pertama sesudahnya bisa butuh 30–60 detik. Backend sebaiknya memanggil `GET /health` sesekali untuk membangunkan layanan.
+> Pada paket gratis Railway, service bisa "tidur" jika lama tidak menerima permintaan, dan berhenti jika kredit bulanan habis. Panggilan pertama setelah tidur bisa lebih lambat. Backend sebaiknya memanggil `GET /health` terlebih dahulu sebelum memakai layanan ini, dan pemilik repo perlu memantau sisa kredit.
 
 ### Jika `/explain-anomaly` menjawab `"sumber_penjelasan": "sederhana"`
 Lihat `kode_fallback` pada responsnya:
 | Kode | Artinya dan solusi |
 |---|---|
-| `TIDAK_ADA_KEY` | `GEMINI_API_KEY` belum terbaca. Di laptop: file harus bernama persis `.env`, satu folder dengan `main.py`. Di Render: cek menu Environment |
+| `TIDAK_ADA_KEY` | `GEMINI_API_KEY` belum terbaca. Di laptop: file harus bernama persis `.env`, satu folder dengan `main.py`. Di Railway: cek tab Variables |
 | `KEY_DITOLAK` | Key salah/nonaktif atau nama model salah. Lihat pesan dari Google di terminal (baris `Gemini HTTP ...`) |
 | `KUOTA_HABIS` | Kuota gratis harian/menit habis. Tunggu; penjelasan sederhana tetap tampil |
 | `TIMEOUT`, `GAGAL_TERHUBUNG` | Gemini lambat atau tidak terjangkau. Coba lagi |
@@ -246,9 +253,6 @@ Cara membaca hasilnya:
 - Kirim header `X-API-Key` dan data nota. **Ambil `harga_jual`, `harga_beli`, dan `is_jasa` dari database katalog** tiap item.
 - Pasang *timeout* dan **jangan menggagalkan transaksi** jika layanan AI tidak menjawab. Saran: 15 detik untuk `/predict-anomaly` dan 20 detik untuk `/explain-anomaly`.
 - Contoh request dan response lengkap, format error (`401`, `422`, `503`, `500`), serta contoh kode Node.js ada di [KONTRAK_API.md](KONTRAK_API.md).
-
-### 5.3 Tangkapan layar
-**[ISI: tautan atau gambar tangkapan layar tampilan penanda anomali dan penjelasannya di aplikasi web]**
 
 ---
 
@@ -478,7 +482,7 @@ Pengujian otomatis ada di `test_explain_anomaly.py` (`python -m pytest -q`, **20
 - **False positive.** Pada data uji, 4,5% nota normal ikut ditandai (14 dari 312). Penanda ini untuk diperiksa, bukan bukti kesalahan.
 - **Data terbatas** pada satu tahun dan satu bengkel.
 - Kualitas penjelasan Gemini belum diukur secara kuantitatif. Pengamanannya adalah format jawaban yang dipaksa, fallback otomatis, dan aturan prompt agar tidak menuduh kasir.
-- Paket gratis Gemini dan Render punya batas kuota dan layanan bisa "tidur", sehingga respons pertama bisa lambat.
+- Paket gratis Gemini dan Railway punya batas kuota/kredit, dan layanan di Railway bisa "tidur", sehingga respons pertama bisa lambat.
 
 ---
 
@@ -533,7 +537,7 @@ F1-score dipilih karena cocok untuk klasifikasi anomali pada kelas yang tidak se
 | Kontrak API tertulis (endpoint, format request/response, kode error) | `KONTRAK_API.md` |
 | Penanganan input tidak valid dan kegagalan layanan AI (Gemini lambat atau kuota habis) dengan pesan jelas | Bagian 8.3 dan 9.6, `main.py`, `penjelas.py` |
 | Dokumentasi API yang dapat dicoba langsung | `/docs` (Swagger) pada layanan |
-| Deploy ke layanan gratis | Render, lihat [bagian 4](#4-cara-menjalankan-aplikasi). Alamat: **[ISI: URL layanan]** |
+| Deploy ke layanan cloud | Railway, lihat [bagian 4](#4-cara-menjalankan-aplikasi). Alamat: **adorable-passion-production-c4135911.up.railway.app/docs** |
 
 ---
 
