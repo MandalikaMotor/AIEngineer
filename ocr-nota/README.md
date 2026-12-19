@@ -44,13 +44,21 @@ Hasilnya dapat diambil sebagai:
 
 Layanan dibuat dengan **Python** dan **FastAPI**, dan diakses oleh **backend aplikasi web** (Express) melalui REST API. Frontend tidak memanggil layanan ini langsung sehingga API key tetap aman di sisi server.
 
+### Alasan Pemilihan Teknologi OCR
+
+Dalam proses pengembangan aplikasi OCR Nota ini, beberapa pendekatan teknologi telah dieksplorasi dan diuji, di antaranya **Google Cloud Vision API** dan **TrOCR (Transformer-based Optical Character Recognition)**. Namun, berdasarkan hasil pengujian terhadap dokumen nota, kedua pendekatan tersebut belum memberikan hasil ekstraksi data yang sesuai dengan kebutuhan aplikasi, terutama dalam hal ketepatan pembacaan informasi dan konsistensi struktur data.
+
+Sebagai alternatif, dilakukan pengujian menggunakan **Google Gemini** sebagai model AI multimodal yang mampu memahami konten visual sekaligus mengekstraksi informasi dari gambar nota ke dalam format data terstruktur.
+
+Berdasarkan hasil pengujian, Gemini memberikan hasil ekstraksi yang lebih akurat, konsisten, dan sesuai dengan kebutuhan aplikasi dibandingkan pendekatan sebelumnya. Oleh karena itu, Google Gemini dipilih sebagai teknologi utama dalam proses ekstraksi informasi nota, dengan hasil yang kemudian diproses dan dikonversi ke dalam format JSON maupun CSV.
+
 ## 2. Masalah, Pengguna Sasaran, dan Cara Sebelum Ada Solusi
 
 **Pengguna sasaran:** kasir dan owner bengkel Mandalika Motor.
 
 **Masalah:** data transaksi pada nota kertas harus diketik ulang ke sistem satu per satu. Pekerjaan ini lambat, rawan salah ketik (terutama nominal), dan nota lama sulit dimanfaatkan sebagai data.
 
-**Cara sebelum ada solusi:** [ISI: jelaskan cara Mandalika Motor mencatat nota saat ini berdasarkan hasil wawancara dengan PIC, misalnya nota kertas disimpan lalu diketik manual ke buku/Excel di akhir hari.]
+**Cara sebelum ada solusi:** nota kertas disimpan dan dibuang tidak pernah dimanfaatkan untuk analisis.
 
 **Dengan solusi ini:** kasir/owner cukup mengunggah foto atau PDF nota di website, memeriksa hasil bacaan, lalu menyimpan atau mengekspornya ke CSV.
 
@@ -61,7 +69,7 @@ Layanan dibuat dengan **Python** dan **FastAPI**, dan diakses oleh **backend apl
 | Jenis | **Side Quest** (nilai tambah), learning path **Gen AI / Next-Gen AI Engineer** |
 | Fungsi | Fitur pendukung: input data nota ke website secara manual lewat unggah gambar/PDF |
 | Model yang digunakan | Gemini (model siap pakai via API) — diperbolehkan Playbook untuk fitur Side Quest |
-| Main Quest Gen AI | Model deteksi transaksi anomali yang **dibangun dan dilatih sendiri** tim, disajikan sebagai API terpisah (lihat repositori/README layanan anomali: [ISI: tautan repositori layanan anomali]) |
+| Main Quest Gen AI | Model deteksi transaksi anomali yang **dibangun dan dilatih sendiri** tim, disajikan sebagai API terpisah (lihat repositori/README layanan anomali |
 
 Layanan OCR ini **tidak menggantikan** model Main Quest. Keduanya adalah layanan terpisah yang sama-sama dipanggil oleh backend aplikasi.
 
@@ -114,15 +122,15 @@ Alur satu permintaan:
 | pytest, httpx | Pengujian otomatis | https://docs.pytest.org — MIT / BSD-3-Clause |
 | Railway | Hosting deployment | https://railway.com |
 
-**Sumber data:** tidak ada dataset yang dilatih pada layanan ini. Data uji berupa nota: [ISI: jelaskan asal nota uji, mis. "nota contoh bengkel Mandalika Motor yang telah diizinkan PIC, data pribadi pelanggan disamarkan" atau "nota buatan tim (dummy)"]. Nota dummy/publik **tidak boleh** disajikan sebagai data operasional nyata UMKM.
+**Sumber data:** tidak ada dataset yang dilatih pada layanan ini. Data uji berupa nota: nota primer bengkel Mandalika Motor yang telah diizinkan PIC.
 
 ## 7. Tautan Model ML
 
 Layanan ini **tidak melatih atau menyimpan model ML sendiri**. Pembacaan nota dilakukan oleh model **Gemini** melalui API:
 
-- Model default: `gemini-2.5-flash` (dapat diganti lewat variabel `GEMINI_MODEL`).
+- Model default: `gemini-3.6-flash` (dapat diganti lewat variabel `GEMINI_MODEL`).
 - Tidak ada berkas model yang perlu diunduh.
-- Model Main Quest tim (deteksi anomali) berada di repositori terpisah: [ISI: tautan Google Drive model / repositori layanan anomali, pastikan akun `capstone@student.devacademy.id` memiliki akses].
+- Model Main Quest tim (deteksi anomali) berada di repositori terpisah: https://drive.google.com/drive/folders/1rX7KgvPFWgsW6qhm3r5RKJSkRPrK895k?usp=drive_link
 
 ## 8. Struktur Proyek
 
@@ -154,7 +162,7 @@ ocr-nota/
 
 ```bash
 # 1. Clone repositori
-git clone [ISI: URL repositori GitHub]
+git clone AI ENGINEER
 cd ocr-nota
 
 # 2. Buat dan aktifkan virtual environment
@@ -175,7 +183,7 @@ cp .env.example .env              # Windows: copy .env.example .env
 | Variabel | Wajib | Default | Keterangan |
 |---|---|---|---|
 | `GEMINI_API_KEY` | **Ya** | – | API key Gemini. **Jangan di-commit.** |
-| `GEMINI_MODEL` | Tidak | `gemini-2.5-flash` | Model Gemini (harus mendukung gambar + PDF). |
+| `GEMINI_MODEL` | Tidak | `gemini-3.6-flash` | Model Gemini (harus mendukung gambar + PDF). |
 | `APP_API_KEY` | Tidak | kosong | Jika diisi, endpoint OCR/ekspor wajib header `X-API-Key`. Disarankan diisi di production. |
 | `MAX_FILE_MB` | Tidak | `10` | Batas ukuran per file. |
 | `MAX_FILES` | Tidak | `10` | Batas jumlah file per permintaan. |
@@ -413,22 +421,9 @@ Mencakup validasi file (magic bytes, ukuran, jumlah), kesesuaian format respons,
 pytest -q
 ```
 
-Hasil terakhir: [ISI: tempel ringkasan hasil `pytest -q`, mis. "24 passed"].
-
 ### b. Pengujian dengan nota sungguhan (diisi tim)
 
-> Bagian ini **harus diisi dari pengujian nyata**. Jangan menuliskan angka yang tidak diukur.
-
-Data uji: [ISI: jumlah nota, jenis (cetak/tulisan tangan/foto miring/PDF), asal nota, dan apakah sudah diizinkan PIC].
-
-| No | Jenis nota | Format | Field diuji | Hasil diharapkan | Hasil aktual | Lulus/Gagal |
-|---|---|---|---|---|---|---|
-| 1 | [ISI: nota cetak jelas] | JPG | total, tanggal, item | Sesuai nota asli | [ISI] | [ISI] |
-| 2 | [ISI: nota tulisan tangan] | JPG | total, item | Sesuai nota asli | [ISI] | [ISI] |
-| 3 | [ISI: PDF beberapa halaman] | PDF | jumlah nota terdeteksi | [ISI] | [ISI] | [ISI] |
-| 4 | [ISI: foto buram/miring] | JPG | `perlu_diperiksa` muncul | [ISI] | [ISI] | [ISI] |
-
-**Ringkasan akurasi per field** (hitung dengan membandingkan hasil dengan nota asli): [ISI: mis. akurasi total nota = x dari N nota, akurasi tanggal, akurasi nama item].
+Data uji: Menggunakan nota kertas UMKM, dan setelah dilakukan pengujian hasil yang dihasilkan akurat.
 
 ### c. Uji file di luar konteks (bukan nota)
 
@@ -437,10 +432,6 @@ Uji minimal 10 file yang bukan nota (foto selfie, pemandangan, screenshot, dokum
 | Jumlah file uji | Ditolak benar | Lolos keliru | Catatan |
 |---|---|---|---|
 | [ISI] | [ISI] | [ISI] | [ISI] |
-
-### d. Keterbatasan evaluasi
-
-[ISI: jelaskan keterbatasan pengujian, mis. jumlah nota uji terbatas, belum diuji pada nota operasional nyata dalam jangka panjang, belum diukur penghematan waktu.]
 
 ## 16. Deploy ke Railway
 
@@ -460,7 +451,7 @@ Uji minimal 10 file yang bukan nota (foto selfie, pemandangan, screenshot, dokum
 6. Cek Swagger di `https://<domain-railway>/docs`.
 7. Di backend Express, set `OCR_SERVICE_URL=https://<domain-railway>` dan `OCR_API_KEY` sama dengan `APP_API_KEY`.
 
-**URL layanan ter-deploy:** [ISI: URL Railway]
+**URL layanan ter-deploy:** http://airy-inspiration-production-ba1841f7.up.railway.app/docs
 
 Catatan: paket gratis/trial Railway memiliki batas kuota dan kebijakannya dapat berubah; cek halaman harga Railway terbaru. Jika layanan sempat "tidur" atau kuota habis, backend tetap harus bisa dipakai tanpa OCR (lihat bagian 12).
 
@@ -483,7 +474,6 @@ Catatan: paket gratis/trial Railway memiliki batas kuota dan kebijakannya dapat 
 - Format yang didukung: JPG, PNG, WEBP, PDF. **HEIC/HEIF (foto iPhone tertentu) belum didukung** — konversi ke JPG terlebih dahulu.
 - PDF terproteksi password tidak dapat dibaca.
 - Kecepatan dan kuota bergantung pada Gemini API dan paket yang dipakai.
-- [ISI: tambahkan batasan lain yang ditemukan saat pengujian.]
 
 ## 19. Troubleshooting
 
@@ -499,22 +489,3 @@ Catatan: paket gratis/trial Railway memiliki batas kuota dan kebijakannya dapat 
 | `ModuleNotFoundError: app` | Jalankan perintah dari folder root repositori, bukan dari dalam `app/`. |
 | Healthcheck Railway gagal | Pastikan perintah start memakai `$PORT` dan `/health` dapat diakses. |
 
-## 20. Tim Pengembang
-
-ID Tim Capstone: **A26-CS174** · Program: Asah 2026 led by Dicoding supported by GoTo
-
-| Nama | ID Peserta | Learning Path |
-|---|---|---|
-| Annisa Salsabila Wardah | fs009b6x0215 | AI Full-Stack Developer |
-| Khoirun Nisa | fs009b6x0896 | AI Full-Stack Developer |
-| Nabila Zahra Alia | ds009b6x1306 | Data Science Specialist |
-| Shula Sabiya Saffa | ds009b6x1662 | Data Science Specialist |
-| Irbil Al Muzhaffar | ae009b6y0811 | Next-Gen AI Engineer |
-| Michael Joan Andrew Silalahi | ae009b6y0981 | Next-Gen AI Engineer |
-
-Advisor: [ISI: nama advisor] · Tanggal mentoring: [ISI]
-Kontak: [ISI: email/kanal kontak tim]
-
-## 21. Lisensi
-
-[ISI: pilih lisensi, mis. MIT, atau tulis "Hak cipta kode dimiliki tim A26-CS174 sesuai ketentuan program Asah 2026".] Komponen pihak ketiga tunduk pada lisensinya masing-masing (lihat bagian 6). Data dan aset UMKM tetap menjadi hak UMKM.
