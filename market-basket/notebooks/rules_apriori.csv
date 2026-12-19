@@ -1,0 +1,27 @@
+antecedents,consequents,support,confidence,lift
+CDI Mio,CDI Vario,0.003,0.4375,143.8125
+CDI Vario,CDI Mio,0.003,1.0,143.8125
+Kampas Rem Belakang,Kampas Rem Cakram Depan,0.007,1.0,143.8125
+Kampas Rem Cakram Depan,Kampas Rem Belakang,0.007,1.0,143.8125
+Ban Luar Corsa,Kampas Ganda,0.003,0.7,22.0644
+Aki,Stang Seher,0.0039,0.2195,18.0392
+Stang Seher,Aki,0.0039,0.3214,18.0392
+Komstir,Stang Seher,0.0043,0.2128,17.4848
+Stang Seher,Komstir,0.0043,0.3571,17.4848
+Gear Set Depan Belakang,Komstir,0.0043,0.2941,14.3992
+Komstir,Gear Set Depan Belakang,0.0043,0.2128,14.3992
+Kaliper Belakang,Ban Luar 100x14,0.0022,0.2,13.5353
+Ban Luar 100x14,Kaliper Belakang,0.0022,0.1471,13.5353
+Gear Set Depan Belakang,Kampas Ganda,0.0056,0.3824,12.052
+Kampas Ganda,Gear Set Depan Belakang,0.0056,0.1781,12.052
+Aki,Aki Bellford,0.0035,0.1951,10.6899
+Aki Bellford,Aki,0.0035,0.1905,10.6899
+Ban Luar 80x14 IRC,Kampas Ganda,0.0022,0.2083,6.5668
+Kampas Ganda,Kampas Kopling FCC,0.0035,0.1096,6.3041
+Kampas Kopling FCC,Kampas Ganda,0.0035,0.2,6.3041
+Aki Bellford,Kampas Ganda,0.0035,0.1905,6.0039
+Kampas Ganda,Aki Bellford,0.0035,0.1096,6.0039
+Blok Seker,CDI Rextor,0.0161,0.1574,5.1026
+CDI Rextor,Blok Seker,0.0161,0.5211,5.1026
+Vanbelt Racing,Blok Seker,0.0026,0.1333,1.3055
+Komstir,Blok Seker,0.0026,0.1277,1.25
