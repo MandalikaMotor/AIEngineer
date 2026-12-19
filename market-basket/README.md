@@ -1,4 +1,4 @@
-# Market Basket Analysis Service (AI Engineer) — [ISI: Nama Produk / Nama UMKM]
+# Market Basket Analysis Service (AI Engineer) — Rekomendasi produk dan suku cadang berbasis Market Basket Analysis (Association Rules)
 
 Deskripsi singkat proyek: **Layanan ini merupakan API rekomendasi produk dan suku cadang berbasis Market Basket Analysis (Association Rules) untuk bengkel Mandalika Motor. Tujuannya adalah membantu pemilik dan kasir memanfaatkan riwayat transaksi digital untuk mengetahui pola pembelian barang secara bersamaan guna mendukung keputusan bisnis, paket bundling, dan pengelolaan stok. Layanan ini disajikan menggunakan FastAPI dan terintegrasi secara online sebagai layanan terpisah yang dikonsumsi oleh backend aplikasi web utama tim Full-Stack.**
 
