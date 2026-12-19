@@ -1,6 +1,0 @@
-.env
-.venv/
-__pycache__/
-nota/
-hasil_json/
-hasil_nota.csv
