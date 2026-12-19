@@ -2,3 +2,6 @@ google-genai
 pydantic
 pypdf
 python-dotenv
+fastapi
+uvicorn[standard]
+python-multipart
